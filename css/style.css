@@ -1,0 +1,28 @@
+.fs-7 {
+  font-size: 0.8rem !important;
+}
+.text-bg-warning-custom {
+  background-color: #ffc1078a !important;
+  color: #212529 !important;
+}
+button[data-bs-toggle="collapse"] {
+  border-radius: 0.7rem 0.7rem 0 0 !important;
+}
+button[data-bs-toggle="collapse"].border.collapsed {
+  border-radius: 0.7rem !important;
+}
+.header {
+  height: 100px;
+  background-color: white;
+}
+.footer {
+  height: 70px;
+  background-color: white;
+}
+.content {
+  margin-top: 100px;
+  margin-bottom: 70px;
+}
+.card {
+  border-radius: 0.7rem !important;
+}
